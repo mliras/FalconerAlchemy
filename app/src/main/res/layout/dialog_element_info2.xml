@@ -1,19 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
     android:layout_width="wrap_content"
     android:layout_height="wrap_content"
     android:padding="24dp"
+    android:gravity="center_horizontal"
     android:background="@drawable/dialog_background">
 
-    <!-- Botón de cierre -->
-    <ImageButton
-        android:id="@+id/dialog_close"
-        android:layout_width="32dp"
-        android:layout_height="32dp"
-        android:layout_alignParentEnd="true"
-        android:layout_alignParentTop="true"
-        android:background="?android:selectableItemBackgroundBorderless"
-        android:src="@android:drawable/ic_menu_close_clear_cancel" />
+    <!-- Botón de cierre (alineado a la derecha) -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageButton
+            android:id="@+id/dialog_close"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_alignParentEnd="true"
+            android:background="?android:selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_close_clear_cancel" />
+    </RelativeLayout>
 
     <!-- Texto del mensaje -->
     <TextView
@@ -22,22 +28,26 @@
         android:layout_height="wrap_content"
         android:textSize="18sp"
         android:textColor="@android:color/black"
-        android:layout_alignParentTop="true"
-        android:layout_alignParentStart="true"
-        android:layout_toStartOf="@id/dialog_close"
-        android:text="Texto aquí" />
+        android:text="Texto aquí"
+        android:paddingTop="8dp"
+        android:gravity="center" />
 
-    <!-- Imagen debajo del texto -->
+    <!-- Imagen principal debajo del texto -->
     <ImageView
         android:id="@+id/dialog_image"
         android:layout_width="128dp"
         android:layout_height="128dp"
-        android:layout_below="@id/dialog_message"
-        android:layout_alignParentStart="true"
         android:layout_marginTop="16dp"
         android:visibility="gone"
+        android:scaleType="fitCenter" />
+
+    <!-- Imagen inferior -->
+    <ImageView
+        android:id="@+id/dialog_bottom_image"
+        android:layout_width="150dp"
+        android:layout_height="150dp"
         android:scaleType="fitCenter"
-        />
+        android:visibility="gone"
+        android:layout_marginTop="16dp" />
 
-</RelativeLayout>
-
+</LinearLayout>

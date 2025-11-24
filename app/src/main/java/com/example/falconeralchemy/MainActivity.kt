@@ -264,7 +264,6 @@ class MainActivity : AppCompatActivity() {
                         recipes[ingredientSet] = result
                         explanations[ingredientSet]=explanation
                         formulas[ingredientSet]=formula
-
                     }
                 }
             }
@@ -523,6 +522,26 @@ private fun addElementToComposition(elementName: String, x: Float, y: Float) {
             dialog.window?.setBackgroundDrawable(ColorDrawable(Color.TRANSPARENT))
             dialog.setContentView(R.layout.dialog_element_info2)
 
+            val bottomImage = dialog.findViewById<ImageView>(R.id.dialog_bottom_image)
+            bottomImage.visibility = View.VISIBLE
+
+            val formulaName = formulas[elementSet]
+            if (!formulaName.isNullOrEmpty()) {
+                val resourceName = formulaName.replace(".jpg", "")
+                val resId = dialog.context.resources.getIdentifier(resourceName, "drawable", dialog.context.packageName)
+
+                if (resId != 0) {
+                    bottomImage.setImageResource(resId)
+                    bottomImage.visibility = View.VISIBLE
+                } else {
+                    bottomImage.visibility = View.GONE
+                }
+            }
+            else {
+                bottomImage.visibility = View.GONE
+            }
+
+
             val messageTextView = dialog.findViewById<TextView>(R.id.dialog_message)
             val imageView = dialog.findViewById<ImageView>(R.id.dialog_image)
             val closeButton = dialog.findViewById<ImageButton>(R.id.dialog_close)
@@ -555,6 +574,7 @@ private fun addElementToComposition(elementName: String, x: Float, y: Float) {
                     removeElementFromComposition(it, draggedContainer)
                 }
             }
+
 
             // Add new result element
             addElementToComposition(result, x, y)
