@@ -1,0 +1,16 @@
+name,image_name,display_name
+h2,ic_h2.png,H2
+h2min,ic_h2_min.png,h2
+r,ic_r.png,r
+va,ic_va.png,VA
+vd,ic_vd.png,VD
+ve,ic_ve.png,VE
+vec,ic_vec.png,VEC
+vep,ic_vep.png,VEP
+vet,ic_vet.png,VET
+vg,ic_vg.png,VG
+vi,ic_vi.png,VI
+vp,ic_vp.png,VP
+covgxe,ic_agua.png,COVgxe
+VG_VEP,ic_agua.png,VG_VEP
+VE_COVgxe,ic_agua.png,VE_COVgxe

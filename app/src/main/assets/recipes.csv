@@ -1,0 +1,11 @@
+ingredient1,ingredient2,result
+va,vp,h2, "¡Correcto! La proporción de varianza fenotípica explicada por la varianza genética aditiva determina la heredabilidad de un carácter.",form_h2min.jpg
+vd,vi,vgnoa, "¡Cierto! La varianza genética no aditiva incluye la varianza debida a las interacciones entre alelos del mismo gen (Varianza Genética Dominante) y a las interacciones entre los alelos de diferentes genes (Varianza Genética Epistática o de Interacción).",Form_h2.jpg
+vgnoa,va,vg, "La Varianza Genética incluye todos los efectos genéticos que determinan un carácter, incluyendo la Varianza Aditiva y la Varianza No aditiva (VD + VI)",Form_Vg.jpg
+vg,vp,H2, "¡Pues sí! El determinismo genético, que es el parámetro que expresa en qué grado los fenotipos están determinados por los genotipos equivale a la proporción de la Varianza Fenotípica determinada por la Varianza Genética.",Form_h2.jpg
+vep,vet,ve, "La Varianza ambiental de un carácter -es decir: la Varianza debida a todos aquellos efectos no genéticos que afectan a un carácter- se puede descomponer según el criterio temporal en Varianza Ambiental Permanente y Varianza Ambiental Temporal.",Form_Ve.jpg
+vg,ve,covgxe, "La Varianza debida a la Interacción Genotipo-Ambiente no es nula cuando la Varianza Fenotípica no puede expresarse como simple suma entre la Varianza Genética y la Varianza Ambiental.", Form_h2.jpg
+vg,vep,vg_vep, "Esta relación sirve para determinar el numerador de un parámetro de interés, cuya estimación no necesita considerar el pedigrí.", Form_h2.jpg
+ve,covgxe,ve_covgxe, "", ,Form_h2.jpg
+ve_covgxe,vg,vp, "", ,Form_Vg.jpg
+vg_vep,vp,r, "¡Correcto! La Repetibilidad equivale a la proporción de la Varianza Fenotípica explicada por la suma de la Varianza Genética y  la Varianza Ambiental Permanente.", Form_r.jpg

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="24dp"
+    android:background="@drawable/dialog_background">
+
+    <!-- Botón de cierre -->
+    <ImageButton
+        android:id="@+id/dialog_close"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        android:background="?android:selectableItemBackgroundBorderless"
+        android:src="@android:drawable/ic_menu_close_clear_cancel" />
+
+    <!-- Texto del mensaje -->
+    <TextView
+        android:id="@+id/dialog_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:textColor="@android:color/black"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentStart="true"
+        android:layout_toStartOf="@id/dialog_close"
+        android:text="Texto aquí" />
+
+    <!-- Imagen debajo del texto -->
+    <ImageView
+        android:id="@+id/dialog_image"
+        android:layout_width="128dp"
+        android:layout_height="128dp"
+        android:layout_below="@id/dialog_message"
+        android:layout_alignParentStart="true"
+        android:layout_marginTop="16dp"
+        android:visibility="gone"
+        android:scaleType="fitCenter"
+        />
+
+</RelativeLayout>
+
